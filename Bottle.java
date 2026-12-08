@@ -9,7 +9,7 @@ public class Bottle {
         this.amount = this.capacity;
     }
     public double updateAmount(double amtToRemove) {
-        if (this.amount - amtToRemove < this.amount * 0.25) this.amount = this.capacity;
+        if (this.amount - amtToRemove < this.amount * 0.25) fill();
         else this.amount = this.amount - amtToRemove;
         return this.amount;
     }
