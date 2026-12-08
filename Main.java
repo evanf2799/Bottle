@@ -6,6 +6,8 @@ public class Main {
         System.out.println(amt);
         amt = water.updateAmount(100.0);
         System.out.println(amt);
+        amt = water.updateAmount(300.0);
+        System.out.println(amt);
         Bottle shampoo = new Bottle(40.0);
         amt = shampoo.updateAmount(30.0);
         System.out.println(amt);
