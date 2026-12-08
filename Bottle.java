@@ -8,4 +8,7 @@ public class Bottle {
     private void fill() {
         this.amount = this.capacity;
     }
+    public double updateAmount(double amtToRemove) {
+        
+    }
 }
