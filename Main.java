@@ -18,7 +18,7 @@ public class Main {
                 amount = b.updateAmount(lineScanner.nextInt());
             }
             total += amount;
-            System.out.println("Line " + l + " has " + amount + " ml");
+            System.out.println("Line " + l + " has " + b.getAmount() + " ml out of " + b.getCapacity() + " ml");
         }
         System.out.println(total);
     }

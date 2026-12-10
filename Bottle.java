@@ -13,4 +13,10 @@ public class Bottle {
         else this.amount = this.amount - amtToRemove;
         return this.amount;
     }
+    public double getAmount() {
+        return this.amount;
+    }
+    public double getCapacity() {
+        return this.capacity;
+    }
 }
