@@ -8,7 +8,9 @@ public class Main {
         Scanner scanner = new Scanner(file);
         double total = 0;
         double amount = 0;
+        double l = 0;
         while(scanner.hasNextLine()) {
+            l += 1;
             String line = scanner.nextLine();
             Scanner lineScanner = new Scanner(line);
             Bottle b = new Bottle(lineScanner.nextInt());
@@ -16,6 +18,7 @@ public class Main {
                 amount = b.updateAmount(lineScanner.nextInt());
             }
             total += amount;
+            System.out.println("Line " + l + " has " + amount + " ml");
         }
         System.out.println(total);
     }
